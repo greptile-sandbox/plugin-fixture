@@ -1,0 +1,5 @@
+{
+  "name": "plugin-fixture",
+  "owner": { "name": "plugin-fixture" },
+  "plugins": [{ "name": "plugin-fixture", "source": "./plugin" }]
+}
